@@ -1,25 +1,31 @@
-# Cortex-Nexus-Sovereign-Industrial-AI
+# Cortex Nexus Sovereign Industrial AI Platform
 
-## 🤖 Introduction
-Welcome to **Cortex-Nexus-Sovereign-Industrial-AI**. We are dedicated to developing decentralized, highly autonomous, and sovereign artificial intelligence frameworks designed for industrial scale and critical infrastructure. Our mission is to bridge advanced neural networks with robust engineering to deliver resilient, self-hosted AI ecosystems.
+Official publisher and governance hub for CINIS-NIO, operated by Michael Ujuku Morim.
 
----
+## Platform Purpose
 
-## 🤝 Community Guidelines
-We welcome developers, researchers, and engineers to collaborate with us. To maintain a productive environment:
-* **Be Respectful:** Standard code of conduct applies across all discussions and pull requests.
-* **Contributing:** Please fork the repository, create a feature branch, and submit a detailed Pull Request. Ensure tests pass before submitting.
-* **Issues:** Use our issue templates to report bugs or suggest architectural enhancements.
+This repository powers the public-facing Cortex Platform for content distribution, brand presentation, and AI-assisted operational workflows across company and public profiles.
 
----
+## What It Does
 
-## 📚 Documentation & Resources
-Looking for deep-dives, API specifications, or deployment guides?
-* **Official Docs:** Maintained within the individual repository `/docs` folders.
-* **Wiki:** Check our comprehensive [GitHub Wiki](https://github.com/Cortex-Nexus-Sovereign-Industrial-AI/.github/wiki) for architectural overviews and design philosophies.
-* **Getting Started:** Refer to our markdown guides to set up your local sovereign environment.
+- Publishes the official company and platform identity.
+- Supports automated content workflows.
+- Organizes public profile and business profile references.
+- Provides a structured landing point for future monetization and service presentation.
 
----
+## Structure
 
-## ☕ Team Culture
-* **What does our team eat for breakfast?** Data streams, localized model weights, and heavy doses of caffeine. We build for the long-haul, fueling our systems with deterministic logic and our bodies with high-energy fuel to keep pushing the boundaries of industrial AI.
+- `index.html` is the live website entry page.
+- `README.md` is the documentation file.
+- All public-facing settings should stay consistent with the company identity.
+
+## Ownership
+
+Owner: Michael Ujuku Morim  
+Organization: CINIS NEXUS INDUSTRY OGOJA  
+Purpose: Publisher, automation, and digital operations platform
+
+## Notes
+
+This platform should remain clear, professional, and policy-compliant.  
+Any automation used here must support legitimate publishing and business operations.
