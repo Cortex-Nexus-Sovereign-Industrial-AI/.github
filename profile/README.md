@@ -5,7 +5,7 @@ Official introduction, collaborative governance hub, and identity framework for 
 ---
 
 ## 🌐 Public Architecture & Ecosystem Links
-* **Sovereign Infrastructure:** [cortex-nexus-sovereign-industrial](https://cortex-nexus-sovereign-industrial)
+* **Sovereign Infrastructure:** [cortex-platform](https://github.com/cortex-nexus-sovereign-industrial/cortex-platform)
 * **Identity Hub:** [about.me/mikecomplexai](https://about.me/mikecomplexai)
 * **Technical Insights:** [@MikecomplexAi](https://youtube.com/@MikecomplexAi)
 * **Professional Network:** [linkedin.com/in/michaelujukumorim](https://linkedin.com/in/michaelujukumorim)
@@ -35,7 +35,7 @@ This repository serves as the welcoming public gateway for the Cortex Platform, 
 To securely initialize or evaluate this operational node locally:
 
 1. **Clone the Hub:**
-   `git clone https://github.com/your-username/cortex-platform.git`
+   `git clone https://github.com/cortex-nexus-sovereign-industrial/cortex-platform.git`
 2. **Verify Entry Point:**
    Review the root `index.html` file hosting the main interactive corporate presentation interface.
 3. **Review Protocols:**
