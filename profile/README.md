@@ -1,31 +1,40 @@
 # Cortex Nexus Sovereign Industrial AI Platform
 
-Official publisher and governance hub for CINIS-NIO, operated by Michael Ujuku Morim.
+Official publisher and governance hub for **CINIS-NIO**, operated by **Michael Ujuku Morim**.
 
-## Platform Purpose
+---
 
-This repository powers the public-facing Cortex Platform for content distribution, brand presentation, and AI-assisted operational workflows across company and public profiles.
+## 🌐 Public Architecture & Links
+* **Sovereign Infrastructure:** [cortex-nexus-sovereign-industrial](https://cortex-nexus-sovereign-industrial)
+* **Identity Hub:** [about.me/mikecomplexai](https://about.me/mikecomplexai)
+* **YouTube Platform:** [@MikecomplexAi](https://youtube.com/@MikecomplexAi)
+* **Professional Network:** [linkedin.com/in/michaelujukumorim](https://linkedin.com/in/michaelujukumorim)
+* **X/Twitter:** [@cortexainexus](https://x.com/@cortexainexus)
+* **Secure Comms:** `cortexnexus@proton.me`
 
-## What It Does
+---
 
-- Publishes the official company and platform identity.
-- Supports automated content workflows.
-- Organizes public profile and business profile references.
-- Provides a structured landing point for future monetization and service presentation.
+## 🛠 Platform Purpose & Capabilities
+This repository serves as the public-facing core of the Cortex Platform for secure content distribution, corporate brand presentation, and automated AI-assisted workflows.
 
-## Structure
+* **Corporate Identity:** Publishes and maintains the official unified system and brand identity.
+* **Agentic Workflows:** Supports automated background processes and content generation pipelines.
+* **Operational Directory:** Organizes public-facing corporate profiles and verified business coordinates.
+* **Monetization Engine:** Provides a stable, high-performance landing vector for service deployment and monetization.
 
-- `index.html` is the live website entry page.
-- `README.md` is the documentation file.
-- All public-facing settings should stay consistent with the company identity.
+---
 
-## Ownership
+## ⚙️ Core Engine & Tech Stack
+* **Frontend Vector:** Standard, high-efficiency HTML5 & CSS3 served directly through `index.html`.
+* **Automation Hub:** Sovereign Millions SDK boot protocols for autonomous agentic orchestration.
+* **Runtime Target:** Optimized for non-custodial hybrid edge environments, specialized cloud instances, and local mobile automation nodes (Termux / Pydroid-3 environments).
 
-Owner: Michael Ujuku Morim  
-Organization: CINIS NEXUS INDUSTRY OGOJA  
-Purpose: Publisher, automation, and digital operations platform
+---
 
-## Notes
+## 🚀 Initialization & Deployment
+To mirror or deploy this operational node directly from this repository structure:
 
-This platform should remain clear, professional, and policy-compliant.  
-Any automation used here must support legitimate publishing and business operations.
+1. **Clone the Environment:**
+   ```bash
+   git clone [https://github.com/your-username/cortex-platform.git](https://github.com/your-username/cortex-platform.git)
+   
