@@ -5,7 +5,7 @@ Official introduction, collaborative governance hub, and identity framework for 
 ---
 
 ## 🌐 Public Architecture & Ecosystem Links
-* **Sovereign Infrastructure:** [cortex-platform](https://github.com/cortex-nexus-sovereign-industrial/cortex-platform)
+* **Sovereign Infrastructure:** [cortex-platform](https://github.com/cortex-nexus-sovereign-industrial-Ai/cortex-platform)
 * **Identity Hub:** [about.me/mikecomplexai](https://about.me/mikecomplexai)
 * **Technical Insights:** [@MikecomplexAi](https://youtube.com/@MikecomplexAi)
 * **Professional Network:** [linkedin.com/in/michaelujukumorim](https://linkedin.com/in/michaelujukumorim)
