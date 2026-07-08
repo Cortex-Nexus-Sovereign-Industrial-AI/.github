@@ -1,56 +1,68 @@
-# Cortex Nexus Sovereign Industrial AI Platform
+# Cortex Platform: Sovereign Industrial AI Core
 
-Official introduction, collaborative governance hub, and identity framework for **CINIS-NIO**, operated by **Michael Ujuku Morim**.
-
----
-
-## 🌐 Public Architecture & Ecosystem Links
-* **Sovereign Infrastructure:** [cortex-platform](https://github.com/cortex-nexus-sovereign-industrial-Ai/cortex-platform)
-* **Identity Hub:** [about.me/mikecomplexai](https://about.me/mikecomplexai)
-* **Technical Insights:** [@MikecomplexAi](https://youtube.com/@MikecomplexAi)
-* **Professional Network:** [linkedin.com/in/michaelujukumorim](https://linkedin.com/in/michaelujukumorim)
-* **Communications Hub:** [@cortexainexus](https://x.com/@cortexainexus)
-* **Secure Channels:** cortexnexus@proton.me
+The primary production engine and orchestration node for **CINIS NEXUS INDUSTRY HQ**, engineered for high-performance, edge-resilient industrial automation.
 
 ---
 
-## 🛠 Platform Mission & Core Capabilities
-This repository serves as the welcoming public gateway for the Cortex Platform, engineered to demonstrate high-performance, low-latency AI-assisted workflows, brand compliance, and collaborative enterprise engineering.
+## 🌐 Unified Ecosystem Directory
 
-* **Unified Digital Identity:** Establishes a transparent, professional, and trusted corporate presence for our ecosystem.
-* **Low-Latency Workflows:** Demonstrates highly optimized, real-time response automation and interactive digital workflows.
-* **Global API Integration:** Restricts sensitive operations (such as financial or transactional data processing) entirely to verified global APIs, ensuring strict alignment with international compliance standards.
-* **Collaborative Gateway:** Provides a structured, clear landing vector designed for open technical partnerships, developer synergy, and industry integration.
+* **Live Platform Link:** [cortex-platform Live](https://cortex-nexus-sovereign-industrial-ai.github.io/cortex-platform/)
+* **Sovereign Infrastructure (Source Code):** [cortex-platform Repository](https://github.com/Cortex-Nexus-Sovereign-Industrial-AI/cortex-platform)
+* **Identity Framework:** [about.me/mikecomplexai](https://about.me/mikecomplexai)
+* **Secure Communications:** `cortexnexus@proton.me`
 
----
-
-## ⚙️ Engineering & Operational Architecture
-* **Frontend Vector:** Standard, high-efficiency HTML5 & CSS3 served directly through `index.html`.
-* **Orchestration Core:** High-trust, predictable agentic system protocols engineered for enterprise task management.
-* **Target Environments:** Built for offline-first resilience, optimized hybrid edge networks, and local developer terminal environments (such as Termux and Pydroid-3 automation setups).
+### 📢 Connected Media Channels
+* **X (Twitter):** [@cortexainexus](https://x.com/@cortexainexus) — Real-time technical updates and industry insights.
+* **TikTok Hub:** [Connected Profile] — Dynamic platform demonstrations and workflow breakdowns.
+* **Technical Insights:** [@MikecomplexAi](https://youtube.com/@MikecomplexAi) — Deep-dive video documentation and architecture reviews.
 
 ---
 
-## 🚀 Collaborative Deployment
-To securely initialize or evaluate this operational node locally:
+## 🛠 Core Architecture & Capabilities
 
-1. **Clone the Hub:**
-   `git clone https://github.com/cortex-nexus-sovereign-industrial/cortex-platform.git`
-2. **Verify Entry Point:**
-   Review the root `index.html` file hosting the main interactive corporate presentation interface.
-3. **Review Protocols:**
-   Inspect standard configurations built specifically for deterministic, safe, human-aligned AI workflows.
-4. **Deploy to Production Edge:**
-   Sync directly via production edge infrastructure (like Netlify or GitHub Pages) for instant, automated delivery.
+This repository houses the core operational layers for our decentralized, offline-first agentic infrastructure.
+
+* **Deterministic Workflows:** Engineered for zero-latency execution across local terminal-level environments (including Termux and Pydroid-3 configurations).
+* **Isolation of Concerns:** Core systems focus purely on localized edge efficiency, completely decoupled from global API integrations.
+* **Resilient Infrastructure:** Designed from the ground up for data sovereignty, private node hosting, and local network survivability.
 
 ---
 
-## 🛡 Ownership & Trusted Governance
-* **Principal Founder:** Michael Ujuku Morim
-* **Organization:** CINIS NEXUS INDUSTRY OGOJA
-* **Core Mandate:** Transparent publishing, secure edge orchestration, and ethical, human-centric industrial automation.
+## ⚙️ Repository & Deployment Structure
+
+```text
+├── index.html          # Main interactive presentation and platform gateway
+├── styles.css          # High-efficiency structural styling
+├── webhook_trigger_engine.py  # Webhook listener (Paystack-first) — use .env for secrets
+├── core/               # Localized orchestration and edge system protocols
+└── README.md           # This primary architectural index
+```
 
 ---
 
-## 📝 Safety & Compliance Statement
-This platform is engineered exclusively for safe, policy-compliant, and transparent operations. It enforces a strict separation of concerns: core infrastructure focuses on localized efficiency and interface responsiveness, while any transaction-related data leverages audited, third-party global financial APIs to ensure total user trust and absolute regulatory compliance.
+## 🧭 Quick start (local development)
+
+1. Clone the repo:
+   git clone https://github.com/Cortex-Nexus-Sovereign-Industrial-AI/cortex-platform.git
+2. Create a Python virtual environment and install requirements (if running the webhook):
+   python -m venv venv
+   source venv/bin/activate
+   pip install -r requirements.txt  # (Flask) — requirements.txt may be added separately
+3. Create a .env file from .env.example and set your secrets locally (do not commit .env).
+4. Run the webhook listener locally (for payments/testing):
+   export FLASK_APP=webhook_trigger_engine.py
+   flask run --port=8080
+   (or) python webhook_trigger_engine.py
+5. Open index.html in a browser or deploy to GitHub Pages for the frontend.
+
+---
+
+## 🛡 Security & Privacy notes
+
+* Never commit secrets (API keys, webhook secrets) to the repository. Use environment variables or a secrets manager.
+* Configure webhook endpoints with HTTPS and validate signatures. See `webhook_trigger_engine.py` for verification examples.
+* Add a privacy policy / terms page if you collect emails or process payments.
+
+---
+
+If you'd like, I will open a PR on branch `update/readme-default` with these changes. I will not include any real secret values — placeholders only.
